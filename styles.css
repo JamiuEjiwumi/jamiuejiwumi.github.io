@@ -76,3 +76,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 @media(max-width:760px){.writing-feature-grid,.writing-academic,.writing-home{grid-template-columns:1fr;gap:25px}.writing-home{padding-block:60px}.value-chain{grid-template-columns:repeat(2,minmax(0,1fr))}.value-chain li{min-height:170px}.writing-context{padding:22px}}
 @media(max-width:420px){.value-chain{grid-template-columns:1fr}.value-chain li{min-height:unset;display:grid;grid-template-columns:35px 1fr}.value-chain small{margin-top:5px}.writing-feature h2{font-size:2rem}}
 @media print{.value-chain{grid-template-columns:repeat(2,1fr)}.value-chain li{min-height:110px}.writing-actions{display:none}}
+
+
+/* Redacted peer-recognition evidence */
+.recognition-evidence{margin:22px 0 0;min-width:0}
+.recognition-evidence>a{display:block;overflow:hidden;border:1px solid var(--line);border-radius:8px;background:#fff}
+.recognition-evidence img{display:block;width:100%;height:auto}
+.recognition-evidence>a:hover,.recognition-evidence>a:focus-visible{border-color:var(--accent)}
+.recognition-evidence figcaption{margin-top:10px;font-size:13px}
