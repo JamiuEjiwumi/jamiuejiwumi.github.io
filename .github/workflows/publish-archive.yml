@@ -26,7 +26,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for f in index.html work.html experience.html method.html profile.html styles.css script.js assets/favicon.svg; do
+          for f in index.html work.html experience.html method.html profile.html styles.css script.js assets/favicon.svg assets/social-card.png; do
             test -s "$f" || { echo "::error file=$f::Missing or empty file"; exit 1; }
           done
           if grep -RIl 'jamiuejiwumi.github.io/jamiu-portfolio/' --include='*.html' .; then
@@ -48,7 +48,7 @@ jobs:
           site="$RUNNER_TEMP/portfolio-site"
           mkdir -p "$site/assets/recognition" "$site/examples"
           cp -- *.html styles.css script.js .nojekyll "$site/"
-          cp -- assets/favicon.svg assets/social-card.svg assets/Jamiu_Ejiwumi_Senior_DevOps_CV.pdf "$site/assets/"
+          cp -- assets/favicon.svg assets/social-card.png assets/Jamiu_Ejiwumi_Senior_DevOps_CV.pdf "$site/assets/"
           cp -- assets/recognition/collaborative-award-redacted.png assets/recognition/effective-award-redacted.png "$site/assets/recognition/"
           cp -- examples/README.md examples/immutable-promotion.yml examples/federation-trust.tf "$site/examples/"
           test -s "$site/assets/Jamiu_Ejiwumi_Senior_DevOps_CV.pdf"
