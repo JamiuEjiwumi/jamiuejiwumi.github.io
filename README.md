@@ -1,6 +1,6 @@
 # Jamiu Ejiwumi — Engineering Portfolio
 
-A responsive static portfolio of eight engineering case studies, career experience, professional recognition, independent reference implementations and practitioner writing.
+A responsive static portfolio of five engineering case studies, career experience, professional recognition, independent reference implementations and practitioner writing.
 
 ## Local preview
 
@@ -21,3 +21,5 @@ The portfolio is hosted at https://jamiuejiwumi.github.io/ using GitHub Pages. C
 - Keep official employment titles accurate and label independent examples as illustrative.
 - Award entries are nominations, not wins. Obtain permission for public use of redacted internal recognition.
 - Keep public examples independent of employer-owned source and validate credentials against issuer records.
+
+Replace `assets/Jamiu_Ejiwumi_Senior_DevOps_CV.pdf` to update the public CV. GitHub Pages publishes this file unchanged.
