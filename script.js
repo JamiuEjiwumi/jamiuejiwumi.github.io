@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     document.addEventListener('pointerdown',e=>{
       if(nav.classList.contains('open')&&!nav.contains(e.target)&&!btn.contains(e.target))close();
     });
-    const mq=window.matchMedia('(min-width: 671px)');
+    const mq=window.matchMedia('(min-width: 901px)');
     mq.addEventListener?.('change',e=>{if(e.matches)close();});
   }
   const year=document.getElementById('year');
