@@ -36,7 +36,7 @@ for p in PAGES:
     for link in parsed[p.name].links:
         u=urlsplit(link)
         if u.scheme or u.netloc or link.startswith(("mailto:","tel:","javascript:")):continue
-        target=(ROOT/unquote(u.path).lstrip("/")) if u.path else p
+        target=(ROOT/unquote(u.path)) if u.path else p
         if target.is_dir():target=target/"index.html"
         if not target.exists():issues.append(f"{p.name}: missing target {link}")
         if u.fragment and target.suffix==".html" and target.exists():
